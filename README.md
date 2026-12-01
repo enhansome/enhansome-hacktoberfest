@@ -22,15 +22,15 @@
 
 ## Repositories Supporting First-Timers
 
-* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,524 | 🐛 136 | 🌐 Python | 📅 2026-11-30
-* [Awesome SEO tools](https://github.com/serpapi/awesome-seo-tools) ⭐ 1,167 | 🐛 475 | 🌐 HTML | 📅 2026-11-02
+* [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) ⭐ 402,954 | 🐛 147 | 🌐 Python | 📅 2026-11-30
+* [Awesome SEO tools](https://github.com/serpapi/awesome-seo-tools) ⭐ 1,167 | 🐛 481 | 🌐 HTML | 📅 2026-11-02
 * [A-Z-Python-Projects](https://github.com/Techiral/A-Z-Python-Projects)
 
 ## Repositories Coding for Beginners
 
 * [JavaScript30](https://github.com/wesbos/JavaScript30) ⭐ 29,315 | 🐛 3 | 🌐 HTML | 📅 2026-06-01
-* [You-Dont-Need-JavaScript](https://github.com/you-dont-need/You-Dont-Need-JavaScript) ⭐ 20,580 | 🐛 77 | 🌐 HTML | 📅 2025-12-04
-* [Python projects](https://github.com/Mrinank-Bhowmick/python-beginner-projects) ⭐ 2,796 | 🐛 118 | 🌐 Python | 📅 2026-06-03
+* [You-Dont-Need-JavaScript](https://github.com/you-dont-need/You-Dont-Need-JavaScript) ⭐ 20,578 | 🐛 77 | 🌐 HTML | 📅 2025-12-04
+* [Python projects](https://github.com/Mrinank-Bhowmick/python-beginner-projects) ⭐ 2,800 | 🐛 118 | 🌐 Python | 📅 2026-06-03
 * [HacktoberFest](https://github.com/reactplay/react-play) ⭐ 1,601 | 🐛 0 | 🌐 JavaScript | 📅 2026-06-04
 * [javascript-mini-projects](https://github.com/thinkswell/javascript-mini-projects) ⭐ 1,546 | 🐛 106 | 🌐 JavaScript | 📅 2026-06-25
 * [LinksHub](https://github.com/rupali-codes/LinksHub) ⭐ 1,013 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-04
@@ -45,40 +45,40 @@
 
 ## Repositories for intermediate/Advanced Coders
 
-* [Ansible](https://github.com/ansible/ansible) ⭐ 71,629 | 🐛 897 | 🌐 Python | 📅 2026-11-23
-* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,672 | 🐛 637 | 🌐 TypeScript | 📅 2026-11-30
-* [Hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 45,944 | 🐛 2,383 | 🌐 Rust | 📅 2026-11-30
-* [Clickvote](https://github.com/clickvote/clickvote) ⭐ 42,722 | 🐛 209 | 🌐 TypeScript | 📅 2026-11-30
-* [Tooljet](https://github.com/ToolJet/ToolJet) ⭐ 41,333 | 🐛 987 | 🌐 HTML | 📅 2026-11-30
-* [Novu](https://github.com/novuhq/novu) ⭐ 40,442 | 🐛 99 | 🌐 TypeScript | 📅 2026-11-30
-* [AdonisJS](https://github.com/adonisjs/core) ⭐ 19,193 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
-* [Wasp](https://github.com/wasp-lang/wasp) ⭐ 18,817 | 🐛 881 | 🌐 TypeScript | 📅 2026-11-30
-* [DocsGPT](https://github.com/arc53/DocsGPT) ⭐ 18,389 | 🐛 88 | 🌐 Python | 📅 2026-11-30
-* [Amplication](https://github.com/amplication/amplication) ⭐ 16,003 | 🐛 666 | 🌐 TypeScript | 📅 2026-06-30
-* [Formbricks](https://github.com/formbricks/formbricks) ⭐ 13,324 | 🐛 143 | 🌐 TypeScript | 📅 2026-11-30
-* [Illacloud](https://github.com/illacloud/illa-builder) ⭐ 12,368 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-23
-* [Hanko](https://github.com/teamhanko/hanko) ⭐ 9,079 | 🐛 81 | 🌐 Go | 📅 2026-11-30
-* [ALVR](https://github.com/alvr-org/ALVR) ⭐ 8,149 | 🐛 141 | 🌐 Rust | 📅 2026-11-29
-* [ALDA](https://github.com/alda-lang/alda) ⭐ 5,969 | 🐛 6 | 🌐 Go | 📅 2026-10-23
-* [Devtron](https://github.com/devtron-labs/devtron) ⭐ 5,645 | 🐛 796 | 🌐 Go | 📅 2026-11-30
-* [Aliucord](https://github.com/Aliucord/Aliucord) ⭐ 4,947 | 🐛 105 | 🌐 Kotlin | 📅 2026-11-27
-* [CrowdDotDev](https://github.com/CrowdDotDev/crowd.dev) ⭐ 3,379 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30
-* [Catima](https://github.com/CatimaLoyalty/Android) ⭐ 1,758 | 🐛 172 | 🌐 Java | 📅 2026-11-29
-* [Configu](https://github.com/configu/configu) ⭐ 1,696 | 🐛 87 | 🌐 TypeScript | 📅 2026-02-17
+* [Ansible](https://github.com/ansible/ansible) ⭐ 71,680 | 🐛 895 | 🌐 Python | 📅 2026-12-01
+* [Appwrite](https://github.com/appwrite/appwrite) ⭐ 58,720 | 🐛 629 | 🌐 TypeScript | 📅 2026-12-01
+* [Hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 45,957 | 🐛 2,381 | 🌐 Rust | 📅 2026-12-01
+* [Clickvote](https://github.com/clickvote/clickvote) ⭐ 42,821 | 🐛 213 | 🌐 TypeScript | 📅 2026-12-01
+* [Tooljet](https://github.com/ToolJet/ToolJet) ⭐ 41,337 | 🐛 953 | 🌐 HTML | 📅 2026-12-01
+* [Novu](https://github.com/novuhq/novu) ⭐ 40,451 | 🐛 95 | 🌐 TypeScript | 📅 2026-12-01
+* [AdonisJS](https://github.com/adonisjs/core) ⭐ 19,192 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-30
+* [Wasp](https://github.com/wasp-lang/wasp) ⭐ 18,819 | 🐛 872 | 🌐 TypeScript | 📅 2026-12-01
+* [DocsGPT](https://github.com/arc53/DocsGPT) ⭐ 18,390 | 🐛 95 | 🌐 Python | 📅 2026-12-01
+* [Amplication](https://github.com/amplication/amplication) ⭐ 16,005 | 🐛 666 | 🌐 TypeScript | 📅 2026-06-30
+* [Formbricks](https://github.com/formbricks/formbricks) ⭐ 13,325 | 🐛 142 | 🌐 TypeScript | 📅 2026-12-01
+* [Illacloud](https://github.com/illacloud/illa-builder) ⭐ 12,370 | 🐛 43 | 🌐 TypeScript | 📅 2026-12-01
+* [Hanko](https://github.com/teamhanko/hanko) ⭐ 9,081 | 🐛 81 | 🌐 Go | 📅 2026-12-01
+* [ALVR](https://github.com/alvr-org/ALVR) ⭐ 8,153 | 🐛 143 | 🌐 Rust | 📅 2026-12-01
+* [ALDA](https://github.com/alda-lang/alda) ⭐ 5,971 | 🐛 6 | 🌐 Go | 📅 2026-10-23
+* [Devtron](https://github.com/devtron-labs/devtron) ⭐ 5,647 | 🐛 799 | 🌐 Go | 📅 2026-12-01
+* [Aliucord](https://github.com/Aliucord/Aliucord) ⭐ 4,948 | 🐛 104 | 🌐 Kotlin | 📅 2026-12-01
+* [CrowdDotDev](https://github.com/CrowdDotDev/crowd.dev) ⭐ 3,379 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-01
+* [Catima](https://github.com/CatimaLoyalty/Android) ⭐ 1,760 | 🐛 173 | 🌐 Java | 📅 2026-11-29
+* [Configu](https://github.com/configu/configu) ⭐ 1,697 | 🐛 87 | 🌐 TypeScript | 📅 2026-02-17
 * [Figma Plugin Resources](https://github.com/figma/plugin-resources) ⭐ 867 | 🐛 15 | 📅 2026-07-17
 * [React.js - Web\_App](https://github.com/UmangDalvadi/Text-Utiles-ReactApp) ⭐ 2 | 🐛 1 | 🌐 JavaScript | 📅 2023-11-01
 * [React.js - Chrome\_Extension](https://github.com/UmangDalvadi/WorkLikeElon-Lolgorithm) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2023-10-16
 
 ## Excluded Repositories From Hacktoberfest 2023
 
-* [app-ideas](https://github.com/florinpop17/app-ideas) ⭐ 98,802 | 🐛 603 | 📅 2025-10-11
-* [First contributions](https://github.com/firstcontributions/first-contributions) ⭐ 57,054 | 🐛 673 | 📅 2026-11-30
+* [app-ideas](https://github.com/florinpop17/app-ideas) ⭐ 98,809 | 🐛 603 | 📅 2025-10-11
+* [First contributions](https://github.com/firstcontributions/first-contributions) ⭐ 57,067 | 🐛 678 | 📅 2026-12-01
 * [Hacktoberfest2023(fineanmol)](https://github.com/fineanmol/Hacktoberfest2023) ⭐ 2,659 | 🐛 22 | 🌐 JavaScript | 📅 2026-10-03
 * [Hacktoberfest(ossamamehmood)](https://github.com/ossamamehmood/Hacktoberfest) ⭐ 1,342 | 🐛 52 | 📅 2025-10-06
 * [Hacktoberfest2023(ossamamehmood)](https://github.com/ossamamehmood/Hacktoberfest2023) ⭐ 1,342 | 🐛 52 | 📅 2025-10-06
 * [Hacktoberfest2023](https://github.com/ossamamehmood/Hacktoberfest2023) ⭐ 1,342 | 🐛 52 | 📅 2025-10-06
 * [hacktoberfest(fineanmol)](https://github.com/fineanmol/hacktoberfest) ⭐ 918 | 🐛 7 | 🌐 JavaScript | 📅 2026-11-30
-* [fork-commit-merge(nikohoffren)](https://github.com/nikohoffren/fork-commit-merge) ⭐ 524 | 🐛 153 | 🌐 CSS | 📅 2026-11-30
+* [fork-commit-merge(nikohoffren)](https://github.com/nikohoffren/fork-commit-merge) ⭐ 524 | 🐛 138 | 🌐 CSS | 📅 2026-12-01
 * [Btecky(laviii123)](https://github.com/laviii123/Btecky) ⚠️ Archived
 * [Swags-for-Developers](https://github.com/MrKrishnaAgarwal/Swags-for-Developers) ⭐ 254 | 🐛 1 | 📅 2025-02-06
 * [Cloudhustlers](https://github.com/SourceFusionHub/program) ⚠️ Archived
@@ -96,18 +96,18 @@
 
 ## Guides and Resources
 
-* [Complete DBMS Guide, From Zero to Hero](https://github.com/donnemartin/system-design-primer) ⭐ 379,834 | 🐛 647 | 🌐 Python | 📅 2026-09-15
-* [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) ⭐ 67,508 | 🐛 5 | 📅 2026-11-26
+* [Complete DBMS Guide, From Zero to Hero](https://github.com/donnemartin/system-design-primer) ⭐ 379,966 | 🐛 648 | 🌐 Python | 📅 2026-09-15
+* [design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers) ⭐ 67,512 | 🐛 5 | 📅 2026-11-26
 * [React-Interview-Questions](https://github.com/sudheerj/reactjs-interview-questions) ⭐ 44,921 | 🐛 17 | 🌐 JavaScript | 📅 2026-10-13
-* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,383 | 🐛 3 | 📅 2026-11-27
-* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,473 | 🐛 12 | 📅 2026-11-13
-* [Frontend Learning Kit](https://github.com/sadanandpai/frontend-learning-kit) ⭐ 4,698 | 🐛 0 | 📅 2026-11-21
-* [complete-web-developer-manual](https://github.com/zero-to-mastery/complete-web-developer-manual) ⭐ 2,437 | 🐛 2 | 📅 2026-02-27
-* [Awesome Indonesia Repo](https://github.com/GitIndonesia/awesome-indonesia-repo) ⭐ 773 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-11-29
+* [awesome-datascience](https://github.com/academic/awesome-datascience) ⭐ 30,385 | 🐛 2 | 📅 2026-12-01
+* [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ⭐ 26,479 | 🐛 12 | 📅 2026-11-13
+* [Frontend Learning Kit](https://github.com/sadanandpai/frontend-learning-kit) ⭐ 4,697 | 🐛 0 | 📅 2026-11-21
+* [complete-web-developer-manual](https://github.com/zero-to-mastery/complete-web-developer-manual) ⭐ 2,438 | 🐛 2 | 📅 2026-02-27
+* [Awesome Indonesia Repo](https://github.com/GitIndonesia/awesome-indonesia-repo) ⭐ 773 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2026-12-01
 * [hacktoberfest-swag.com - Another Hacktoberfest swag list](https://github.com/benbarth/hacktoberfest-swag) ⭐ 268 | 🐛 4 | 🌐 CSS | 📅 2026-11-14
 * [indonesian NLP resources](https://github.com/kirralabs/indonesian-NLP-resources) ⭐ 234 | 🐛 0 | 📅 2020-09-19
-* [Git Tutorial in Bahasa Indonesia 2](https://github.com/petanikode/belajar-git) ⭐ 229 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-03
-* [Git Tutorial in Bahasa Indonesia](https://github.com/endymuhardin/belajarGit) ⭐ 182 | 🐛 18 | 📅 2023-10-02
+* [Git Tutorial in Bahasa Indonesia 2](https://github.com/petanikode/belajar-git) ⭐ 229 | 🐛 2 | 🌐 JavaScript | 📅 2026-12-01
+* [Git Tutorial in Bahasa Indonesia](https://github.com/endymuhardin/belajarGit) ⭐ 183 | 🐛 18 | 📅 2023-10-02
 * [Hacktoberfest 2023 ZTM projects](https://github.com/zero-to-mastery/Hacktoberfest-2023) ⭐ 104 | 🐛 0 | 📅 2023-10-25
 * [web-dev-resources](https://github.com/chryz-hub/web-dev-resources) ⭐ 40 | 🐛 1 | 📅 2022-01-09
 * [Hacktoberfest Tracker Mobile App](https://play.google.com/store/apps/details?id=com.hacktoberfesttrackerapp) [github](https://github.com/KeyboardNinjas/hacktoberfest-mobileapp) ⭐ 1 | 🐛 21 | 🌐 JavaScript | 📅 2023-01-04
@@ -135,10 +135,10 @@
 
 ## Cheat sheets
 
-* [React+TypeScript Cheatsheets](https://github.com/typescript-cheatsheets/react) ⭐ 47,090 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-09
-* [V Programming Language Cheat Sheet](https://github.com/vlang/v/blob/master/doc/docs.md) ⭐ 38,166 | 🐛 598 | 🌐 V | 📅 2026-11-30
+* [React+TypeScript Cheatsheets](https://github.com/typescript-cheatsheets/react) ⭐ 47,089 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-09
+* [V Programming Language Cheat Sheet](https://github.com/vlang/v/blob/master/doc/docs.md) ⭐ 38,176 | 🐛 608 | 🌐 V | 📅 2026-12-01
 * [Docker Cheat Sheet](https://github.com/wsargent/docker-cheat-sheet) ⭐ 22,557 | 🐛 7 | 📅 2024-12-31
-* [Kubernetes Cheat Sheet](https://github.com/dennyzhang/cheatsheet-kubernetes-A4) ⭐ 2,183 | 🐛 0 | 🌐 Shell | 📅 2024-02-25
+* [Kubernetes Cheat Sheet](https://github.com/dennyzhang/cheatsheet-kubernetes-A4) ⭐ 2,182 | 🐛 0 | 🌐 Shell | 📅 2024-02-25
 * [Scala Cheat Sheet](https://github.com/riiswa/Scala-CheatSheet) ⭐ 91 | 🐛 0 | 🌐 HTML | 📅 2019-06-28
 * [Computer-Network-CheatSheet](https://github.com/UmangDalvadi/CheatSheets/blob/main/Computer-Network.txt) ⭐ 5 | 🐛 0 | 📅 2025-03-15
 * [git-CheatSheet-beginner](https://github.com/UmangDalvadi/CheatSheets/blob/main/git-commands.txt) ⭐ 5 | 🐛 0 | 📅 2025-03-15
@@ -192,4 +192,4 @@ To the extent possible under law, [Otacilio Maia](https://github.com/OtacilioN) 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
